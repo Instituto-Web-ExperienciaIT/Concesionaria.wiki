@@ -1,4 +1,4 @@
-# Gitflow
+# Explicacion basica sobre trabajar con Git y ramas
 
 Definir un Gitflow propio es parte de elegir como un equipo va a trabajar en conjunto. Para el equipo de `Concesionaria` vamos a utilizar la siguiente estructura
 
