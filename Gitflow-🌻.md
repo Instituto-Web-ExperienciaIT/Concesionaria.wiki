@@ -2,7 +2,7 @@
 
 Definir un Gitflow propio es parte de elegir como un equipo va a trabajar en conjunto. Para el equipo de `Concesionaria` vamos a utilizar la siguiente estructura
 
-![image](https://github.com/Instituto-Web-ExperienciaIT/Concesionaria/assets/68082746/25646938-fc45-457d-a65c-9b9c4ba55f8b)
+![image](https://github.com/Instituto-Web-ExperienciaIT/Concesionaria/assets/68082746/6fab844a-8b36-4b4c-b108-845673078cfb)
 
 El flujo normal va a ser, salimos de nuestro codigo local
 
