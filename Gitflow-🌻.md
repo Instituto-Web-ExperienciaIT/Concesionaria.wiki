@@ -9,6 +9,7 @@ El flujo normal va a ser, salimos de nuestro codigo local
 - Lo subimos a una feature branch 
 - Este pasa por desarollo (hacemos QA y pruebas aca)
 - Cuando esta todo ok pasamos a master (prod)
+- Una vez nuestro codigo se desplego en desarollo, salimos de esa rama devuelta
 
 Si algo se rompe el master
 
